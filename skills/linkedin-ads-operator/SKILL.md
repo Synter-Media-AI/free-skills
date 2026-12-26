@@ -11,7 +11,7 @@ Operate LinkedIn Ads through Synter MCP for B2B / ABM workflows.
 
 1. Complete **`synter-mcp-setup`** (Synter MCP connected + OAuth’d accounts).
 2. Prefer read-only tools first; every write/publish is **approve ≠ activate**.
-3. Hosted path: [syntermedia.ai](https://syntermedia.ai?utm_source=skills_sh&utm_medium=skill_body&utm_campaign=operator) — Solo / Scale / Crucible Managed (never a Free cloud tier).
+3. Hosted path: [synterai.com](https://synterai.com?utm_source=skills_sh&utm_medium=skill_body&utm_campaign=operator) — Solo / Scale / Crucible Managed (never a Free cloud tier).
 
 ## Core MCP tools
 
@@ -39,9 +39,9 @@ Operate LinkedIn Ads through Synter MCP for B2B / ABM workflows.
 
 Part of the [Synter free-skills](https://github.com/Synter-Media-AI/free-skills) collection — open MIT agent skills for advertising.
 
-**Run this against live OAuth’d ad accounts:** install Synter MCP (`synter-mcp-setup`), then open [syntermedia.ai](https://syntermedia.ai?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills) (Solo / Scale / Crucible Managed). Skills files are free to clone; hosted Synter is **never a Free cloud tier**.
+**Run this against live OAuth’d ad accounts:** install Synter MCP (`synter-mcp-setup`), then open [synterai.com](https://synterai.com?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills) (Solo / Scale / Crucible Managed). Skills files are free to clone; hosted Synter is **never a Free cloud tier**.
 
-- 🌐 [syntermedia.ai](https://syntermedia.ai?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills)
+- 🌐 [synterai.com](https://synterai.com?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills)
 - 📦 [skills.sh/Synter-Media-AI/free-skills](https://skills.sh/Synter-Media-AI/free-skills)
 - 📚 [GitHub free-skills](https://github.com/Synter-Media-AI/free-skills)
 

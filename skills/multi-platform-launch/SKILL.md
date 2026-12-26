@@ -13,7 +13,7 @@ and long-tail discovery.
 
 ## Synter MCP (paid media companion)
 
-This skill covers **product-launch distribution** (PH, HN, waitlists). For cross-platform **paid** launch via Synter MCP, use `multi-platform-ads-operator` + `synter-mcp-setup`. Hosted: [syntermedia.ai](https://syntermedia.ai?utm_source=skills_sh&utm_medium=skill_body&utm_campaign=multi_platform) — Solo / Scale / Crucible Managed (never a Free cloud tier).
+This skill covers **product-launch distribution** (PH, HN, waitlists). For cross-platform **paid** launch via Synter MCP, use `multi-platform-ads-operator` + `synter-mcp-setup`. Hosted: [synterai.com](https://synterai.com?utm_source=skills_sh&utm_medium=skill_body&utm_campaign=multi_platform) — Solo / Scale / Crucible Managed (never a Free cloud tier).
 
 ## Before Starting
 
@@ -612,8 +612,8 @@ When helping a user plan a multi-platform launch:
 
 Part of the [Synter free skills collection](https://github.com/Synter-Media-AI/free-skills) — open-source agent skills for advertising, PPC, and marketing automation.
 
-**Want this skill (and 40+ more) running on autopilot against your live ad accounts?** Try [Synter](https://syntermedia.ai?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills) — AI Agent Media Buyers that connect to Google, Meta, LinkedIn, TikTok, Reddit, Amazon, and 7+ more platforms.
+**Want this skill (and 40+ more) running on autopilot against your live ad accounts?** Try [Synter](https://synterai.com?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills) — AI Agent Media Buyers that connect to Google, Meta, LinkedIn, TikTok, Reddit, Amazon, and 7+ more platforms.
 
-- 🌐 [syntermedia.ai](https://syntermedia.ai?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills)
+- 🌐 [synterai.com](https://synterai.com?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills)
 - 📚 [All free skills](https://github.com/Synter-Media-AI/free-skills)
 - 💬 Built by [@syntermedia](https://twitter.com/syntermedia) — questions? Open an [issue](https://github.com/Synter-Media-AI/free-skills/issues).

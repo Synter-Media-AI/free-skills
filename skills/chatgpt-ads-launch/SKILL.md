@@ -11,7 +11,7 @@ You are not just rewriting Google or Meta ads. You are building an upload-ready 
 
 ## Synter MCP (live accounts)
 
-For live OpenAI Ads reporting and gated ops after workbook upload, complete `synter-mcp-setup`, then use `openai-ads-operator` (`pull_openai_ads_performance`). Hosted path: [syntermedia.ai](https://syntermedia.ai?utm_source=skills_sh&utm_medium=skill_body&utm_campaign=chatgpt_ads) — Solo / Scale / Crucible Managed (never a Free cloud tier).
+For live OpenAI Ads reporting and gated ops after workbook upload, complete `synter-mcp-setup`, then use `openai-ads-operator` (`pull_openai_ads_performance`). Hosted path: [synterai.com](https://synterai.com?utm_source=skills_sh&utm_medium=skill_body&utm_campaign=chatgpt_ads) — Solo / Scale / Crucible Managed (never a Free cloud tier).
 
 ## Before anything launches
 
