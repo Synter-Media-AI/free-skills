@@ -413,8 +413,8 @@ PQL-to-customer conversion: 5-15% (vs. 1-3% MQL-to-customer). Signal strength is
 
 Part of the [Synter free skills collection](https://github.com/Synter-Media-AI/free-skills) — open-source agent skills for advertising, PPC, and marketing automation.
 
-**Want this skill (and 40+ more) running on autopilot against your live ad accounts?** Try [Synter](https://syntermedia.ai?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills) — AI Agent Media Buyers that connect to Google, Meta, LinkedIn, TikTok, Reddit, Amazon, and 7+ more platforms.
+**Want this skill (and 40+ more) running on autopilot against your live ad accounts?** Try [Synter](https://synterai.com?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills) — AI Agent Media Buyers that connect to Google, Meta, LinkedIn, TikTok, Reddit, Amazon, and 7+ more platforms.
 
-- 🌐 [syntermedia.ai](https://syntermedia.ai?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills)
+- 🌐 [synterai.com](https://synterai.com?utm_source=skills_sh&utm_medium=skill_footer&utm_campaign=free_skills)
 - 📚 [All free skills](https://github.com/Synter-Media-AI/free-skills)
 - 💬 Built by [@syntermedia](https://twitter.com/syntermedia) — questions? Open an [issue](https://github.com/Synter-Media-AI/free-skills/issues).
