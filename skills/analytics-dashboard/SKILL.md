@@ -1,11 +1,11 @@
 ---
 name: analytics-dashboard
-description: "Unify ad spend from 43+ platforms with GA4, PostHog, Mixpanel, and CRM pipeline revenue into verified multi-channel reporting with zero fabricated metrics."
+description: "Unify ad spend from 30+ ad platforms with GA4, PostHog, Mixpanel, and CRM pipeline revenue into verified multi-channel reporting with zero fabricated metrics."
 ---
 
 # Analytics Dashboard
 
-Unify ad spend from 43+ platforms with GA4, PostHog, Mixpanel, and CRM pipeline revenue into verified multi-channel reporting with zero fabricated metrics.
+Unify ad spend from 30+ ad platforms with GA4, PostHog, Mixpanel, and CRM pipeline revenue into verified multi-channel reporting with zero fabricated metrics.
 
 ## Synter MCP Tools Used
 

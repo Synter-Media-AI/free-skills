@@ -34,7 +34,7 @@ flowchart TD
    - Inspect `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `first_referrer`, `first_conversion_url`, and HubSpot equivalents (`hs_analytics_source`, `hs_analytics_source_data_1`, `hs_analytics_source_data_2`).
    - If `utm_campaign` is `null` or direct/organic, classify the lead as non-paid - never credit or scale the ad on unattributed leads.
 2. **Filter Internal Tests, Spam & Generic Webmail:**
-   - Exclude `@syntermedia.ai`, `@synterai.com`, `@clientdomain.com`, `test*` aliases, and repeat internal IP/founder tests.
+   - Exclude `@synterai.com`, `@synterai.com`, `@clientdomain.com`, `test*` aliases, and repeat internal IP/founder tests.
    - Separate corporate B2B domains (`name@company.com`) from consumer webmail (`@gmail.com`, `@yahoo.com`, `@hotmail.com`, `@icloud.com`). Flag targeting/form friction if B2B webmail exceeds `50%` with no company URL.
 3. **Verify Hard Submit Truth vs. Soft Proxy Events:**
    - Confirm primary bidding optimizes on completed payload webhooks (`generate_lead`, `Lead`, `CompleteRegistration`, `BookMeeting`), **not** `/thank-you` page loads, button clicks, or dwell-time triggers. Demote page-view proxies before any budget edit.

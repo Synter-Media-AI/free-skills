@@ -37,7 +37,7 @@ claude mcp add --transport http synter-ads https://mcp.synterai.com
 | [amazon-ads-optimizer](skills/amazon-ads-optimizer) | Optimize Amazon Sponsored Products, Brands, and Display campaigns with ACOS/TACOS analysis, search term mining, and bid strategies. Use when |
 | [amazon-dsp-mcp](skills/amazon-dsp-mcp) | Manages Amazon DSP programmatic orders, line items, domain targeting, and asynchronous campaign, inventory, and audience reports. Use when l |
 | [analytics](skills/analytics) | When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name even |
-| [analytics-dashboard](skills/analytics-dashboard) | Unify ad spend from 43+ platforms with GA4, PostHog, Mixpanel, and CRM pipeline revenue into verified multi-channel reporting with zero fabr |
+| [analytics-dashboard](skills/analytics-dashboard) | Unify ad spend from 30+ ad platforms with GA4, PostHog, Mixpanel, and CRM pipeline revenue into verified multi-channel reporting with zero fabr |
 | [anomaly-detector](skills/anomaly-detector) | Statistical anomaly detection in campaign metrics. Use when detecting spend spikes, CTR drops, budget runaway, metric outliers, or configuri |
 | [applovin-ads-mcp](skills/applovin-ads-mcp) | Lists authorized AppLovin Axon and AppDiscovery advertiser campaigns and pulls 45-day daily or cohort performance reports via Synter. Use wh |
 | [aso](skills/aso) | When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why d |
